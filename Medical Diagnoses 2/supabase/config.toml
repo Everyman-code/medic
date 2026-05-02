@@ -1,0 +1,4 @@
+project_id = "ntualcrrfpzxdlrfycgq"
+
+[functions.diagnose]
+verify_jwt = false
